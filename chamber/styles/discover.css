@@ -46,12 +46,13 @@ body{
 .header-home nav button{
     background: none;
     border: none;
-    color: var(--accent1);
+    
     font-size: 24px;
     cursor: pointer;
 }
 nav a{
     display: none;
+    color: var(--accent2);
 }
 .nav-home.show {
     position: absolute;
@@ -71,15 +72,16 @@ nav a{
 }
 .nav-home.show a {
     display: block;
-    color: var(--accent1);
+    
     padding: 10px 0;
     text-decoration: none;
     align-self: center;
+    
    
 }
 nav a.active {
     background-color: var(--wayfinding);
-    color: #ffffff !important;
+    color: #ffffff;
     padding: 6px 12px;
     border-radius: 5px;
     font-weight: bold;
@@ -92,6 +94,16 @@ main{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+.visit-banner {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    background-color: var(--background-color, #f4f7fa);
+    border-left: 4px solid var(--primary-color, #1f6feb);
+    font-size: 0.95rem;
 }
 .place-1 { grid-area: card1; }
 .place-2 { grid-area: card2; }
@@ -141,6 +153,8 @@ main{
   height: 200px;
   object-fit: cover;
   border-radius: 6px;
+  display: block;
+  transition: transform 0.3s ease, filter 0.3s ease;
 }
 
 
@@ -196,13 +210,17 @@ footer section{
 }
 
 @media (min-width: 641px) and (max-width: 1024px) {
-  #discover {
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-areas:
-      "card1 card1"
-      "card2 card3"
-      "card4 card5"
-      "card6 card7"
-      "card8 card8";
-  }
+    #discover {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+        "card1 card1"
+        "card2 card3"
+        "card4 card5"
+        "card6 card7"
+        "card8 card8";
+    }
+    .discover-card figure:hover img {
+    transform: scale(1.04);
+    filter: brightness(1.03);
+    }
 }

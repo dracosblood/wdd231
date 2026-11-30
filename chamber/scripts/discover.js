@@ -44,7 +44,7 @@ function renderPlaces(placeList) {
 
     const button = document.createElement("button");
     button.type = "button";
-    button.textContent = "learn more";
+    button.textContent = "Learn more";
 
     card.append(title, figure, address, description, button);
     discoverContainer.appendChild(card);
@@ -53,3 +53,25 @@ function renderPlaces(placeList) {
 
 renderPlaces(places);
 
+const visitMessage = document.querySelector("#visit-message");
+const lastVisit = localStorage.getItem("discoverLastVisit");
+const currentTime = Date.now();
+const msPerDay = 1000 * 60 * 60 * 24;
+
+if (visitMessage) {
+  if (!lastVisit) {
+    visitMessage.textContent = "Welcome! Let us know if you have any questions.";
+  } else {
+    const daysBetween = Math.floor((currentTime - Number(lastVisit)) / msPerDay);
+
+    if (daysBetween < 1) {
+      visitMessage.textContent = "Back so soon! Awesome!";
+    } else if (daysBetween === 1) {
+      visitMessage.textContent = "You last visited 1 day ago.";
+    } else {
+      visitMessage.textContent = `You last visited ${daysBetween} days ago.`;
+    }
+  }
+}
+
+localStorage.setItem("discoverLastVisit", String(currentTime));
