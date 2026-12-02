@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="Browse phones, tablets, and laptops at Inversiones Total ZC. Filter by category and inspect full specifications for the final project of BYU Pathway.">
+    <meta name="author" content="Darwin J Tovar">
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/index-large.css">
+    <script type="module" src="scripts/store.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"/>
+    <link rel="icon" href="images/favicon.ico"  type="image/x-icon"/> 
+
+    <title>Store | Inversiones Total ZC</title>
+    <meta property="og:title" content="Store page of Inversiones Total ZC for the final project to the BYU Pathway wordlwide">
+    <meta property="og:description" content="Explore the Store page of Inversiones Total ZC for the final project to the BYU Pathway wordlwide">
+    <meta property="og:url" content="https://dracosblood.github.io/wdd231/finalproject/store.html">
+    <meta property="og:image" content="https://dracosblood.github.io/wdd231/finalproject/images/zc.webp">
+    </head>
+<body>
+    <header class="header-home">
+        <section class="nav-title">
+            
+            <img src="images/favicon-32x32.png" alt="logo for Inverciones Total ZC">
+            <h2>Inversiones Total ZC</h2>
+        </section>
+
+        <nav class="nav-home">
+            <button id="hamburger">&#9776;</button>
+            <a href="index.html" >Home</a>
+            <a href="store.html" class="active">Store</a>
+            <a href="about.html">About Us</a>
+            <a href="feedback.html" >Feedback</a>
+
+        </nav>
+    </header>
+
+    <main class="store-main">
+        <section class="store-header">
+        <h1>Store Catalog</h1>
+        <p>Filter devices by category or view full technical specifications.</p>
+
+        <div class="filter-controls" role="group" aria-label="Filter devices by category">
+            <button type="button" class="filter-btn active" data-category="all">All</button>
+            <button type="button" class="filter-btn" data-category="phone">Phones</button>
+            <button type="button" class="filter-btn" data-category="tablet">Tablets</button>
+            <button type="button" class="filter-btn" data-category="laptop">Laptops</button>
+        </div>
+        </section>
+
+        <section aria-label="Device catalog">
+        <div id="store-container" class="featured-grid" aria-live="polite">
+            <p class="loading-message">Loading devices...</p>
+        </div>
+        </section>
+
+        <dialog id="device-modal" class="device-modal">
+        <div class="modal-content">
+            <button type="button" id="close-modal" class="modal-close" aria-label="Close modal">✕</button>
+            <div id="modal-body"></div>
+        </div>
+        </dialog>
+    </main>
+    <footer>
+        <section class="footer-info">
+            <h3>Inversiones Total ZC</h3>
+            <p>Address: 45 Pagayos Street, Guiria, Sucre, Venezuela</p>
+            <p>Phone: +58 295 1234567</p>
+            <p>Email: info@zc.com</p>
+        </section>
+        <section class="contact">
+            <a href="linkedin" target="_blank" aria-label="LinkedIn"><img src="images/linkedin.png" alt="icon of linkedin"></a>
+            <a href="github" target="_blank" aria-label="github"><img src="images/signo-de-github.png" alt="icon of github"></a>
+            <a href="facebook" target="_blank" aria-label="facebook"><img src="images/facebook.png" alt="icon of facebook"></a>
+        </section>
+        <section class="js-footer">
+            <p id="year"><span></span></p>
+            <p id="lastModified"></p>
+        </section>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,405 @@
+{
+ 
+  "devices": [
+    {
+      "id": "phone-001",
+      "category": "phone",
+      "brand": "Samsung",
+      "model": "Galaxy A55 5G",
+      "name": "Samsung Galaxy A55 5G 256GB",
+      "price": 380.00,
+      "currency": "USD",
+      "stock": 12,
+      "condition": "new",
+      "image": "./images/smartphone/a55.webp",
+      "description": "Smartphone with a 6.6-inch 120Hz Super AMOLED FHD+ display, IP67 water resistance, and 50MP main camera.",
+      "specs": {
+        "ram": "8GB",
+        "storage": "256GB",
+        "display": "6.6-inch Super AMOLED FHD+ 120Hz",
+        "processor": "Exynos 1480",
+        "battery": "5000 mAh",
+        "os": "Android 14"
+      }
+    },
+    {
+      "id": "phone-002",
+      "category": "phone",
+      "brand": "Samsung",
+      "model": "Galaxy A10",
+      "name": "Samsung Galaxy A10 32GB",
+      "price": 95.00,
+      "currency": "USD",
+      "stock": 8,
+      "condition": "used",
+      "image": "./images/smartphone/a10.webp",
+      "description": "Compact entry-level smartphone with a 6.2-inch HD+ display, ideal for calls, messaging, and basic everyday use.",
+      "specs": {
+        "ram": "2GB",
+        "storage": "32GB",
+        "display": "6.2-inch IPS LCD HD+",
+        "processor": "Exynos 7884",
+        "battery": "3400 mAh",
+        "os": "Android 11"
+      }
+    },
+    {
+      "id": "phone-003",
+      "category": "phone",
+      "brand": "Samsung",
+      "model": "Galaxy S23 Ultra",
+      "name": "Samsung Galaxy S23 Ultra 256GB",
+      "price": 790.00,
+      "currency": "USD",
+      "stock": 4,
+      "condition": "new",
+      "image": "./images/smartphone/a23.webp",
+      "description": "Flagship phone with a built-in S Pen, 200MP main camera, optical zoom, and 6.8-inch 120Hz Dynamic AMOLED 2X display.",
+      "specs": {
+        "ram": "12GB",
+        "storage": "256GB",
+        "display": "6.8-inch Dynamic AMOLED 2X QHD+ 120Hz",
+        "processor": "Snapdragon 8 Gen 2 for Galaxy",
+        "battery": "5000 mAh",
+        "os": "Android 14"
+      }
+    },
+    {
+      "id": "phone-004",
+      "category": "phone",
+      "brand": "Samsung",
+      "model": "Galaxy S20 FE",
+      "name": "Samsung Galaxy S20 FE 128GB",
+      "price": 250.00,
+      "currency": "USD",
+      "stock": 6,
+      "condition": "used",
+      "image": "./images/smartphone/s20.webp",
+      "description": "Fan Edition smartphone with a 120Hz Super AMOLED display, solid performance, and triple rear camera.",
+      "specs": {
+        "ram": "6GB",
+        "storage": "128GB",
+        "display": "6.5-inch Super AMOLED FHD+ 120Hz",
+        "processor": "Snapdragon 865",
+        "battery": "4500 mAh",
+        "os": "Android 13"
+      }
+    },
+    {
+      "id": "phone-005",
+      "category": "phone",
+      "brand": "Tecno",
+      "model": "Tecno Spark 10C",
+      "name": "Tecno Spark 10C 64GB",
+      "price": 120.00,
+      "currency": "USD",
+      "stock": 15,
+      "condition": "new",
+      "image": "./images/smartphone/tecno10c.webp",
+      "description": "Smartphone with a 6.6-inch display and 13MP main camera.",
+      "specs": {
+        "ram": "4GB",
+        "storage": "64GB",
+        "display": "6.6-inch",
+        "processor": "MediaTek Helio G37",
+        "battery": "5000 mAh",
+        "os": "Android 13"
+      }
+    },
+    {
+      "id": "phone-006",
+      "category": "phone",
+      "brand": "Tecno",
+      "model": "Tecno Spark 20 Pro",
+      "name": "Tecno Spark 20 Pro 128GB",
+      "price": 150.00,
+      "currency": "USD",
+      "stock": 12,
+      "condition": "new",
+      "image": "./images/smartphone/tecnospark20.webp",
+      "description": "Smartphone with a 6.8-inch display and 50MP main camera.",
+      "specs": {
+        "ram": "6GB",
+        "storage": "128GB",
+        "display": "6.8-inch",
+        "processor": "MediaTek Helio G85",
+        "battery": "5000 mAh",
+        "os": "Android 13"
+      }
+    },
+    {
+      "id": "phone-007",
+      "category": "phone",
+      "brand": "Xiaomi",
+      "model": "Xiaomi Redmi Note 12",
+      "name": "Xiaomi Redmi Note 12 128GB",
+      "price": 200.00,
+      "currency": "USD",
+      "stock": 10,
+      "condition": "new",
+      "image": "./images/smartphone/xiaomi.webp",
+      "description": "Smartphone with a 6.67-inch AMOLED display and 48MP main camera.",
+      "specs": {
+        "ram": "6GB",
+        "storage": "128GB",
+        "display": "6.67-inch AMOLED",
+        "processor": "Qualcomm Snapdragon 4 Gen 1",
+        "battery": "5000 mAh",
+        "os": "Android 13"
+      }
+    },
+    {
+      "id": "phone-008",
+      "category": "phone",
+      "brand": "Motorola",
+      "model": "Motorola Moto G Power (2023)",
+      "name": "Motorola Moto G Power (2023) 64GB",
+      "price": 180.00,
+      "currency": "USD",
+      "stock": 8,
+      "condition": "new",
+      "image": "./images/smartphone/motorola.webp",
+      "description": "Smartphone with a 6.5-inch LCD display and 50MP main camera.",
+      "specs": {
+        "ram": "4GB",
+        "storage": "64GB",
+        "display": "6.5-inch LCD",
+        "processor": "MediaTek Helio G37",
+        "battery": "5000 mAh",
+        "os": "Android 13"
+      }
+    },
+    {
+      "id": "phone-009",
+      "category": "phone",
+      "brand": "Apple",
+      "model": "iPhone 14 Pro",
+      "name": "Apple iPhone 14 Pro 256GB",
+      "price": 999.00,
+      "currency": "USD",
+      "stock": 5,
+      "condition": "new",
+      "image": "./images/smartphone/iphone.webp",
+      "description": "Smartphone with a 6.1-inch Super Retina XDR display and 48MP main camera.",
+      "specs": {
+        "ram": "6GB",
+        "storage": "256GB",
+        "display": "6.1-inch Super Retina XDR",
+        "processor": "Apple A16 Bionic",
+        "battery": "3200 mAh",
+        "os": "iOS 16"
+      }
+    },
+    {
+      "id": "tablet-001",
+      "category": "tablet",
+      "brand": "Apple",
+      "model": "iPad 10th Gen",
+      "name": "Apple iPad 10.9\" Wi-Fi 64GB",
+      "price": 349.00,
+      "currency": "USD",
+      "stock": 7,
+      "condition": "new",
+      "image": "./images/tablets/ipad10.9.webp",
+      "description": "Versatile tablet featuring a 10.9-inch Liquid Retina display and USB-C port.",
+      "specs": {
+        "storage": "64GB",
+        "display": "10.9-inch Liquid Retina",
+        "processor": "Apple A14 Bionic",
+        "connectivity": "Wi-Fi 6, USB-C",
+        "accessory_support": "Apple Pencil (1st gen / USB-C)",
+        "os": "iPadOS"
+      }
+    },
+    {
+        "id": "tablet-002",
+        "category": "tablet",
+        "brand": "Samsung",
+        "model": "Samsung Galaxy Tab A11",
+        "name": "Samsung Galaxy Tab A11 10.4\" Wi-Fi",
+        "price": 249.00,
+        "currency": "USD",
+        "stock": 10,
+        "condition": "new",
+        "image": "./images/tablets/samsunga11.webp",
+        "description": "Affordable tablet with a 10.4-inch display and long-lasting battery.",
+        "specs": {
+            "storage": "64GB",
+            "display": "10.4-inch HD",
+            "processor": "Exynos 1280",
+            "connectivity": "Wi-Fi 6, USB-C",
+            "accessory_support": "Samsung S Pen (2nd gen)",
+            "os": "Android 13"
+        }
+    },
+    {
+        "id": "tablet-003",
+        "category": "tablet",
+        "brand": "Lenovo",
+        "model": "Lenovo Tab M11",
+        "name": "Lenovo Tab M11 11\" Wi-Fi",
+        "price": 199.00,
+        "currency": "USD",
+        "stock": 8,
+        "condition": "new",
+        "image": "./images/tablets/lenovom11.webp",
+        "description": "Affordable tablet with a 11-inch display and long-lasting battery.",
+        "specs": {
+            "storage": "64GB",
+            "display": "11-inch HD",
+            "processor": "Snapdragon 888",
+            "connectivity": "Wi-Fi 6, USB-C",
+            "accessory_support": "Lenovo S Pen (2nd gen)",
+            "os": "Android 13"
+        }
+    },
+    {
+        "id": "tablet-004",
+        "category": "tablet",
+        "brand": "Apple",
+        "model": "iPad 11",
+        "name": "Apple iPad 11 10.9\" Wi-Fi 64GB",
+        "price": 499.00,
+        "currency": "USD",
+        "stock": 5,
+        "condition": "new",
+        "image": "./images/tablets/ipad11.webp",
+        "description": "Versatile tablet featuring a 10.9-inch Liquid Retina display and USB-C port.",
+        "specs": {
+            "storage": "64GB",
+            "display": "10.9-inch Liquid Retina",
+            "processor": "Apple A14 Bionic",
+            "connectivity": "Wi-Fi 6, USB-C",
+            "accessory_support": "Apple Pencil (1st gen / USB-C)",
+            "os": "iPadOS"
+        }
+    },
+    {
+        "id": "tablet-005",
+        "category": "tablet",
+        "brand": "Redmi",
+        "model": "Redmi Pad 2",
+        "name": "Redmi Pad 2 10.61\" Wi-Fi 64GB",
+        "price": 179.00,
+        "currency": "USD",
+        "stock": 12,
+        "condition": "new",
+        "image": "./images/tablets/redmipad2.webp",
+        "description": "Affordable tablet with a 10.61-inch display and long-lasting battery.",
+        "specs": {
+            "storage": "64GB",
+            "display": "10.61-inch HD",
+            "processor": "MediaTek Helio G85",
+            "connectivity": "Wi-Fi 6, USB-C",
+            "accessory_support": "Redmi S Pen (2nd gen)",
+            "os": "Android 13"
+        }
+    },
+    {
+        "id": "tablet-006",
+        "category": "tablet",
+        "brand": "Tecno",
+        "model": "Tecno Mega Pad Se",
+        "name": "Tecno Mega Pad Se 10.4\" Wi-Fi 64GB",
+        "price": 149.00,
+        "currency": "USD",
+        "stock": 10,
+        "condition": "new",
+        "image": "./images/tablets/tecnomegapadse.webp",
+        "description": "Affordable tablet with a 10.4-inch display and long-lasting battery.",
+        "specs": {
+            "storage": "64GB",
+            "display": "10.4-inch HD",
+            "processor": "MediaTek Helio G85",
+            "connectivity": "Wi-Fi 6, USB-C",
+            "accessory_support": "Tecno S Pen (2nd gen)",
+            "os": "Android 13"
+        }
+    },
+    {
+      "id": "laptop-001",
+      "category": "laptop",
+      "brand": "Lenovo",
+      "model": "IdeaPad Slim 3",
+      "name": "Lenovo IdeaPad Slim 3 15.6\" Ryzen 5",
+      "price": 520.00,
+      "currency": "USD",
+      "stock": 5,
+      "condition": "new",
+      "image": "./images/laptops/lenovo3.webp",
+      "description": "Lightweight laptop for office work, study, and everyday multitasking with fast SSD storage.",
+      "specs": {
+        "processor": "AMD Ryzen 5 7520U",
+        "ram": "16GB LPDDR5",
+        "storage": "512GB SSD NVMe",
+        "display": "15.6-inch FHD",
+        "graphics": "AMD Radeon Graphics",
+        "os": "Windows 11"
+      }
+    },
+    {
+        "id": "laptop-002",
+        "category": "laptop",
+        "brand": "HP",
+        "model": "HP Pavilion 15",
+        "name": "HP Pavilion 15 15.6\" Intel Core i5",
+        "price": 650.00,
+        "currency": "USD",
+        "stock": 3,
+        "condition": "new",
+        "image": "./images/laptops/hppavilon15.webp",
+        "description": "Powerful laptop for work and entertainment with Intel Core i5 processor and dedicated graphics.",
+        "specs": {
+            "processor": "Intel Core i5-1235U",
+            "ram": "16GB DDR4",
+            "storage": "512GB SSD NVMe",
+            "display": "15.6-inch FHD IPS",
+            "graphics": "NVIDIA GeForce MX550",
+            "os": "Windows 11"
+        }
+    },
+    {
+        "id": "laptop-003",
+        "category": "laptop",
+        "brand": "Dell",
+        "model": "Dell Inspiron 14",
+        "name": "Dell Inspiron 14 14\" Intel Core i7",
+        "price": 850.00,
+        "currency": "USD",
+        "stock": 4,
+        "condition": "new",
+        "image": "./images/laptops/dellinspiron.webp",
+        "description": "Compact and versatile laptop with Intel Core i7 processor, ideal for productivity and multimedia tasks.",
+        "specs": {
+            "processor": "Intel Core i7-1255U",
+            "ram": "16GB DDR4",
+            "storage": "512GB SSD NVMe",
+            "display": "14-inch FHD IPS",
+            "graphics": "Intel Iris Xe Graphics",
+            "os": "Windows 11"
+        }
+    },
+    {
+        "id": "laptop-004",
+        "category": "laptop",
+        "brand": "Lenovo",
+        "model": "Lenovo IdeaPad 5",
+        "name": "Lenovo IdeaPad 5 15.6\" Intel Core i5",
+        "price": 600.00,
+        "currency": "USD",
+        "stock": 6,
+        "condition": "new",
+        "image": "./images/laptops/lenovo5.webp",
+        "description": "Affordable laptop for everyday use with Intel Core i5 processor and sufficient performance for most tasks.",
+        "specs": {
+            "processor": "Intel Core i5-1235U",
+            "ram": "16GB DDR4",
+            "storage": "512GB SSD NVMe",
+            "display": "15.6-inch FHD IPS",
+            "graphics": "Intel UHD Graphics",
+            "os": "Windows 11"
+        }
+    }
+  ]
+
+}

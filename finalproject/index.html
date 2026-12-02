@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is a site plan for the final project section of the website for CSE231">
+    <meta name="author" content="Darwin J Tovar">
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/index-large.css" media="screen and (min-width: 768px)">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"/>
+    <link rel="icon" href="images/favicon.ico"  type="image/x-icon"/> 
+
+    
+    <script src="scripts/index.js" defer></script>
+    
+    <title>Inversiones Total ZC</title>
+    <meta property="og:title" content="Homepage of Inversiones Total ZC for the final project to the BYU Pathway wordlwide">
+    <meta property="og:description" content="Explore the Homepage of Inversiones Total ZC for the final project to the BYU Pathway wordlwide">
+    <meta property="og:url" content="https://dracosblood.github.io/wdd231/finalproject/index.html">
+    <meta property="og:image" content="https://dracosblood.github.io/wdd231/finalproject/images/zc.webp">
+</head>
+<body>
+    <header class="header-home">
+        <section class="nav-title">
+            
+            <img src="images/favicon-32x32.png" alt="logo for Inverciones Total ZC">
+            <h2>Inversiones Total ZC</h2>
+        </section>
+
+        <nav class="nav-home">
+            <button id="hamburger">&#9776;</button>
+            <a href="index.html" class="active">Home</a>
+            <a href="store.html">Store</a>
+            <a href="about.html">About Us</a>
+            <a href="feedback.html" >Feedback</a>
+
+        </nav>
+    </header>
+  
+    <main class="home-main">
+       
+        <section class="hero">
+            <div class="hero-content">
+            <span class="hero-badge">Technology in Güiria</span>
+            <h2>Smartphones, tablets and laptops at the best price</h2>
+            <p>
+                Find new devices and guaranteed with personalized advice at Inversiones Total ZC.
+            </p>
+            <div class="hero-actions">
+                <a href="store.html" class="btn-primary">Explore Catalog</a>
+                <a href="about.html" class="btn-secondary">Get to know us</a>
+            </div>
+            </div>
+            <div class="hero-image">
+            <img src="images/zc.webp" alt="Equipos tecnológicos Inversiones Total ZC" loading="lazy">
+            </div>
+        </section>
+        <p id="visit-info" class="visit-info" aria-live="polite"></p>
+        
+        <section class="categories-section">
+            <h2>Our Categories</h2>
+            <div class="categories-grid">
+            <article class="category-card">
+                <h3>📱 Smartphones</h3>
+                <p>Latest generation smartphones with warranty and support.</p>
+                <a href="store.html?categoria=celular">See Smartphones →</a>
+            </article>
+
+            <article class="category-card">
+                <h3>📟 Tablets</h3>
+                <p>Ideal for study, design, reading, and entertainment.</p>
+                <a href="store.html?categoria=tablet">See tablets →</a>
+            </article>
+
+            <article class="category-card">
+                <h3>💻 Laptops</h3>
+                <p>Power and portability for work, the office, and university.</p>
+                <a href="store.html?categoria=laptop">See laptops →</a>
+            </article>
+            </div>
+        </section>
+
+        
+        <section class="featured-section">
+            <div class="section-header">
+            <h2>Featured Teams</h2>
+            <a href="store.html" class="view-all">See all</a>
+            </div>
+            <div id="featured-container" class="featured-grid"></div>
+        </section>
+        <dialog id="device-modal" class="device-modal">
+            <div class="modal-content">
+                <button type="button" id="close-modal" class="modal-close" aria-label="Cerrar modal">✕</button>
+                <div id="modal-body"></div>
+            </div>
+        </dialog>
+        
+    </main>
+
+
+    <footer>
+        <section class="footer-info">
+            <h3>Inversiones Total ZC</h3>
+            <p>Address: 45 Pagayos Street, Guiria, Sucre, Venezuela</p>
+            <p>Phone: +58 295 1234567</p>
+            <p>Email: info@zc.com</p>
+        </section>
+        <section class="contact">
+            <a href="linkedin" target="_blank" aria-label="LinkedIn"><img src="images/linkedin.png" alt="icon of linkedin"></a>
+            <a href="github" target="_blank" aria-label="github"><img src="images/signo-de-github.png" alt="icon of github"></a>
+            <a href="facebook" target="_blank" aria-label="facebook"><img src="images/facebook.png" alt="icon of facebook"></a>
+        </section>
+        <section class="js-footer">
+            <p id="year"><span></span></p>
+            <p id="lastModified"></p>
+        </section>
+    </footer>
+</body>
+</html>
