@@ -157,7 +157,7 @@ function openDeviceModal(device) {
     <div class="modal-header-grid">
       <img src="${imageSrc}" alt="${device.name}">
       <div>
-        <span class="hero-badge">${device.category} · ${device.condition}</span>
+        <span class="hero-zcb">${device.category} · ${device.condition}</span>
         <h3>${device.name}</h3>
         <p>${device.description}</p>
         <p class="product-price">${device.currency || "USD"} $${Number(device.price).toFixed(2)}</p>

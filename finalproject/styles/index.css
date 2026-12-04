@@ -180,7 +180,7 @@ main li{
   background-color: #ffffff;
 }
 
-.hero-badge {
+.hero-zcb {
   display: inline-block;
   font-size: 0.85rem;
   font-weight: 600;
@@ -191,14 +191,14 @@ main li{
   margin-bottom: 0.75rem;
 }
 
-.hero-content h2 {
+.hero-zc h2 {
   font-size: 2rem;
   line-height: 1.2;
   margin-bottom: 1rem;
   color: #1a2536;
 }
 
-.hero-content p {
+.hero-zc p {
   color: #4a5568;
   margin-bottom: 1.5rem;
   line-height: 1.6;
@@ -243,7 +243,7 @@ main li{
 }
 
 
-.categories-section h2,
+.categories-card h2,
 .section-header h2 {
   color: #1a2536;
   margin-bottom: 1rem;
@@ -255,7 +255,7 @@ main li{
   align-items: center;
 }
 
-.categories-grid,
+.categories-cardgrid,
 .featured-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
