@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <meta name="description" content="Send your feedback for Inversiones Total ZC in Güiria, Municipio Valdez: smartphones, tablets, laptops, and personalized customer care.">
+    <meta name="author" content="Darwin J Tovar">
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/index-large.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"/>
+    <link rel="icon" href="images/favicon.ico"  type="image/x-icon"/> 
+
+
+    <script type="module" src="scripts/index.js"></script>
+    <title>Feedback | Inversiones Total ZC</title>
+    <meta property="og:title" content="Feedback page of Inversiones Total ZC for the final project to the BYU Pathway wordlwide">
+    <meta property="og:description" content="Share your experience, product questions, or feedback with Inversiones Total ZC in Güiria">
+    <meta property="og:url" content="https://dracosblood.github.io/wdd231/finalproject/feedback.html">
+    <meta property="og:image" content="https://dracosblood.github.io/wdd231/finalproject/images/zc.webp">
+</head>
+<body>
+    <header class="header-home">
+        <section class="nav-title">
+            
+            <img src="images/favicon-32x32.png" alt="logo for Inverciones Total ZC">
+            <h2>Inversiones Total ZC</h2>
+        </section>
+
+        <nav class="nav-home">
+            <button id="hamburger">&#9776;</button>
+            <a href="index.html" >Home</a>
+            <a href="store.html">Store</a>
+            <a href="about.html" >About Us</a>
+            <a href="feedback.html" class="active">Feedback</a>
+
+        </nav>
+    </header>
+    <main class="feedback-main">
+        <section class="feedback-header">
+        <span class="hero-badge">We Value Your Opinion</span>
+        <h1>Customer Feedback</h1>
+        <p>Tell us about your visit, ask about a specific device, or suggest products you would like to see in our store.</p>
+        </section>
+
+        <section class="feedback-form-section">
+        <form method="get" action="thanks.html" class="feedback-form">
+            <div class="form-group">
+            <label for="full-name">Full Name *</label>
+            <input type="text" id="full-name" name="fullName" required placeholder="Enter your full name">
+            </div>
+
+            <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+            </div>
+
+            <div class="form-group">
+            <label for="phone">Phone Number (Optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="+58 412 0000000">
+            </div>
+
+            <div class="form-group">
+            <label for="device-interest">Device Category</label>
+            <select id="device-interest" name="deviceCategory">
+                <option value="">Select a category...</option>
+                <option value="Smartphone">Smartphone</option>
+                <option value="Tablet">Tablet</option>
+                <option value="Laptop">Laptop</option>
+                <option value="General Service">General Service / Store Visit</option>
+            </select>
+            </div>
+
+            <div class="form-group">
+            <label for="rating">Overall Experience *</label>
+            <select id="rating" name="rating" required>
+                <option value="5 - Excellent">5 - Excellent</option>
+                <option value="4 - Very Good">4 - Very Good</option>
+                <option value="3 - Good">3 - Good</option>
+                <option value="2 - Fair">2 - Fair</option>
+                <option value="1 - Needs Improvement">1 - Needs Improvement</option>
+            </select>
+            </div>
+
+            <div class="form-group">
+            <label for="comments">Comments or Questions *</label>
+            <textarea id="comments" name="comments" rows="5" required placeholder="Write your feedback or device inquiry here..."></textarea>
+            </div>
+
+            <input type="hidden" id="timestamp" name="timestamp">
+
+            <button type="submit" class="btn-primary submit-btn">Send Feedback</button>
+        </form>
+        </section>
+    </main>
+    <footer>
+        <section class="footer-info">
+            <h3>Inversiones Total ZC</h3>
+            <p>Address: 45 Pagayos Street, Guiria, Sucre, Venezuela</p>
+            <p>Phone: +58 295 1234567</p>
+            <p>Email: info@zc.com</p>
+        </section>
+        <section class="contact">
+            <a href="linkedin" target="_blank" aria-label="LinkedIn"><img src="images/linkedin.png" alt="icon of linkedin"></a>
+            <a href="github" target="_blank" aria-label="github"><img src="images/signo-de-github.png" alt="icon of github"></a>
+            <a href="facebook" target="_blank" aria-label="facebook"><img src="images/facebook.png" alt="icon of facebook"></a>
+        </section>
+        <section class="js-footer">
+            <p id="year"><span></span></p>
+            <p id="lastModified"></p>
+        </section>
+    </footer>
+
+</body>
+</html>

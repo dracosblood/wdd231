@@ -490,3 +490,119 @@ footer section{
   color: #ffffff;
   border-color: #1a2536;
 }
+
+
+/*CSS for About us*/
+
+.about-main {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.about-hero,
+.about-story {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 1.75rem;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 8px 24px rgba(15, 43, 91, 0.06);
+}
+
+.about-story h2 {
+  color: #0f2b5b;
+  margin-bottom: 0.75rem;
+}
+
+
+/*CSS for Feedback form*/
+.feedback-main {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+.feedback-header,
+.feedback-form-section {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 24px rgba(15, 43, 91, 0.06);
+}
+
+.feedback-header {
+  text-align: center;
+}
+
+.feedback-header h1 {
+  color: #0f2b5b;
+  margin: 0.5rem 0;
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #0f2b5b;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.75rem 0.9rem;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #1e293b;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #0f2b5b;
+  box-shadow: 0 0 0 3px rgba(15, 43, 91, 0.12);
+}
+
+.submit-btn {
+  margin-top: 0.5rem;
+  padding: 0.85rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.confirmation-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  border-left: 4px solid #0f2b5b;
+  padding-left: 1rem;
+}
+
+.confirmation-box h2 {
+  color: #0f2b5b;
+  margin-bottom: 0.35rem;
+}
+
+.storage-note {
+  margin-top: 0.6rem;
+  color: #c8102e;
+  font-weight: 600;
+  font-size: 0.9rem;
+}

@@ -230,3 +230,70 @@ function trackVisitInStorage() {
     
 
 }
+
+//funtion for the form feeback//
+const feedbackForm = document.querySelector(".feedback-form");
+const timestampInput = document.querySelector("#timestamp");
+
+if (feedbackForm && timestampInput) {
+  feedbackForm.addEventListener("submit", () => {
+    timestampInput.value = new Date().toLocaleString();
+  });
+}
+
+const summaryContainer = document.querySelector("#thanks-summary");
+
+function saveFeedbackToStorage(entry) {
+  const existing = JSON.parse(localStorage.getItem("zcFeedbackList")) || [];
+  existing.push(entry);
+  localStorage.setItem("zcFeedbackList", JSON.stringify(existing));
+  return existing.length;
+}
+
+function renderConfirmation() {
+  if (!summaryContainer) return;
+
+  const params = new URLSearchParams(window.location.search);
+  const fullName = params.get("fullName")?.trim() || "";
+  const email = params.get("email")?.trim() || "";
+  const phone = params.get("phone")?.trim() || "Not provided";
+  const deviceCategory = params.get("deviceCategory")?.trim() || "Not specified";
+  const rating = params.get("rating")?.trim() || "Not specified";
+  const comments = params.get("comments")?.trim() || "";
+  const timestamp = params.get("timestamp")?.trim() || new Date().toLocaleString();
+
+  if (!fullName && !email && !comments) {
+    summaryContainer.innerHTML = `
+      <p>No feedback parameters were found in the URL. Please submit the form from the Feedback page first.</p>
+    `;
+    return;
+  }
+
+  const entry = {
+    fullName,
+    email,
+    phone,
+    deviceCategory,
+    rating,
+    comments,
+    timestamp
+  };
+
+  const totalSaved = saveFeedbackToStorage(entry);
+
+  summaryContainer.innerHTML = `
+    <div class="confirmation-box">
+      <h2>Submission Summary</h2>
+      <p><strong>Name:</strong> ${fullName}</p>
+      <p><strong>Email:</strong> ${email}</p>
+      <p><strong>Phone:</strong> ${phone}</p>
+      <p><strong>Category:</strong> ${deviceCategory}</p>
+      <p><strong>Rating:</strong> ${rating}</p>
+      <p><strong>Comments:</strong> ${comments}</p>
+      <p><strong>Submitted:</strong> ${timestamp}</p>
+      <p class="storage-note">Your Feedback is sent! (Total feedback entries: ${totalSaved}).</p>
+    </div>
+  `;
+}
+
+renderConfirmation();
