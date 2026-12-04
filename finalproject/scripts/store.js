@@ -31,7 +31,7 @@ function getInitialCategoryFromUrl() {
 }
 
 function setActiveFilterButton(category) {
-  const buttons = document.querySelectorAll(".filter-btn");
+  const buttons = document.querySelectorAll(".filterbtn");
   buttons.forEach((btn) => {
     const isMatch = btn.dataset.category === category;
     btn.classList.toggle("active", isMatch);
@@ -127,7 +127,7 @@ function renderDevices(devices) {
       </div>
       <div class="product-footer">
         <span class="product-price">${formattedPrice}</span>
-        <button type="button" class="btn-secondary btn-details">View details</button>
+        <button type="button" class="btnsecondary btn-details">View details</button>
       </div>
     `;
 
@@ -151,7 +151,7 @@ function applyCategoryFilter(category) {
 }
 
 function setupFilterEvents() {
-  const buttons = document.querySelectorAll(".filter-btn");
+  const buttons = document.querySelectorAll(".filterbtn");
   buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
       const selectedCategory = btn.dataset.category || "all";
