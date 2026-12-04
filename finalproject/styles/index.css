@@ -210,8 +210,8 @@ main li{
   flex-wrap: wrap;
 }
 
-.btn-primary,
-.btn-secondary {
+.btnprimary,
+.btnsecondary {
   text-decoration: none;
   padding: 0.75rem 1.4rem;
   border-radius: 8px;
@@ -219,18 +219,18 @@ main li{
   transition: opacity 0.2s ease;
 }
 
-.btn-primary {
+.btnprimary {
   background-color: var(--bg-nav);
   color: #ffffff;
 }
 
-.btn-secondary {
+.btnsecondary {
   border: 1px solid #1a2536;
   color: #1a2536;
 }
 
-.btn-primary:hover,
-.btn-secondary:hover {
+.btnprimary:hover,
+.btnsecondary:hover {
   opacity: 0.85;
 }
 
@@ -262,7 +262,7 @@ main li{
   gap: 1.25rem;
 }
 
-.category-card,
+.categor-card,
 .product-card {
   border: 1px solid #dcdcdc;
   border-radius: 12px;
@@ -274,7 +274,7 @@ main li{
   gap: 0.75rem;
 }
 
-.category-card a,
+.categor-card a,
 .view-all {
   color: #c8102e;
   font-weight: 600;
@@ -296,12 +296,12 @@ main li{
 
 
 .product-card,
-.category-card {
+.categor-card {
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .product-card:hover,
-.category-card:hover {
+.categor-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 22px rgba(26, 37, 54, 0.1);
   border-color: #c8102e;
@@ -469,7 +469,7 @@ footer section{
   margin-top: 1.25rem;
 }
 
-.filter-btn {
+.filterbtn {
   padding: 0.55rem 1.15rem;
   border-radius: 999px;
   border: 1px solid #cbd5e1;
@@ -480,12 +480,12 @@ footer section{
   transition: all 0.2s ease;
 }
 
-.filter-btn:hover {
+.filterbtn:hover {
   border-color: #c8102e;
   color: #c8102e;
 }
 
-.filter-btn.active {
+.filterbtn.active {
   background-color: #1a2536;
   color: #ffffff;
   border-color: #1a2536;

@@ -85,7 +85,7 @@ function renderFeaturedCards(devices) {
       </div>
       <div class="product-footer">
         <span class="product-price">${formattedPrice}</span>
-        <button type="button" class="btn-secondary btn-details">View details</button>
+        <button type="button" class="btnsecondary btn-details">View details</button>
             </div>
             `;
 
@@ -167,7 +167,7 @@ function openDeviceModal(device) {
     <h4>Technical Specifications</h4>
     <ul class="modal-specs">${specsList}</ul>
     <div class="modal-actions">
-      <a href="store.html?category=${encodeURIComponent(device.category)}" class="btn-primary">See more in the store</a>
+      <a href="store.html?category=${encodeURIComponent(device.category)}" class="btnprimary">See more in the store</a>
     </div>
   `;
     localStorage.setItem(LAST_VIEWED_KEY, device.name);
